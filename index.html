@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja Elegance Acessórios </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#fff7fb;color:#333}  
+
+/* HEADER */
+header{background:linear-gradient(90deg,#2b0a2e,#4a0f4f,#7a1c74);color:white}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 40px}
+nav h1{font-weight:600;letter-spacing:1px}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:white;text-decoration:none;font-weight:550}
+nav a:hover{color:#ffd700}
+
+/* SLIDER */
+.slider{position:relative;width:100%;height:360px;overflow:hidden}
+.slides{display:flex;width:300%;height:100%;animation:slide 15s infinite}
+.slides img{width:100%;height:100%;object-fit:cover}
+@keyframes slide{
+0%{margin-left:0}
+30%{margin-left:0}
+33%{margin-left:-100%}
+63%{margin-left:-100%}
+66%{margin-left:-200%}
+96%{margin-left:-200%}
+100%{margin-left:0}}
+
+
+section{padding:20px 8%;max-width:1300px;margin:auto}
+h2{margin-bottom:25px;font-size:28px;color:#5a0f57}
+
+
+/* SLIDER PREMIUM */
+
+.slider{
+  position:relative;
+  height:320px;
+  overflow:hidden;
+}
+
+.slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  opacity:0;
+  animation:fade 15s infinite;
+}
+
+.slide:nth-child(1){animation-delay:0s}
+.slide:nth-child(2){animation-delay:5s}
+.slide:nth-child(3){animation-delay:10s}
+
+.slide img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  filter:brightness(65%);
+}
+
+/* TEXTO SOBRE IMAGEM */
+
+.caption{
+  position:absolute;
+  top:50%;
+  left:8%;
+  transform:translateY(-50%);
+  color:white;
+  max-width:500px;
+}
+
+.caption h2{
+  font-size:32px;
+  margin-bottom:10px;
+  color:white;
+}
+
+.caption p{
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+/* BOTÃO */
+
+.btn-slide{
+  background:#FFFF00;              
+  color:#2b0a2e;
+  padding:14px 26px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  display:inline-block;
+}
+
+.btn-slide:hover{
+  background:#ffd700;
+}
+
+/* ANIMAÇÃO */
+
+@keyframes fade{
+  0%{opacity:0}
+  5%{opacity:1}
+  30%{opacity:1}
+  35%{opacity:0}
+  100%{opacity:0}
+}
+
+/* HOME BOX */
+.homebox{background:white;padding:35px;border-radius:16px;box-shadow:0 8px 25px rgba(0,0,0,0.07);line-height:1.7}
+
+/* PRODUTOS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.card{background:white;border-radius:18px;padding:15px;text-align:center;box-shadow:0 10px 25px rgba(0,0,0,0.08);transition:.35s}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 35px rgba(0,0,0,0.12)}
+.card img{width:100%;height:230px;object-fit:cover;border-radius:14px}
+.card h3{margin:12px 0 6px}
+.price{color:#7a1c74;font-weight:600;margin-bottom:10px}
+
+/* WHATS BUTTON */
+.btn{
+display:inline-block;
+background:#FFFF00;
+color:#2b0a2e;
+padding:11px 18px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+margin-top:8px;
+}
+.btn:hover{background:#ffd700}
+
+/* CONTATO */
+.contact-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px}
+form{background:white;padding:28px;border-radius:16px;box-shadow:0 8px 25px rgba(0,0,0,0.08)}
+input,textarea{width:100%;padding:13px;margin-bottom:14px;border-radius:9px;border:1px solid #ddd;font-size:14px}
+textarea{height:130px;resize:none}
+button{background:#5a0f57;color:white;border:none;padding:13px;border-radius:10px;font-weight:600;cursor:pointer;width:100%}
+button:hover{background:#7a1c74}
+
+.info{background:white;padding:28px;border-radius:16px;box-shadow:0 8px 25px rgba(0,0,0,0.08);line-height:2}
+
+footer{background:#2b0a2e;color:white;text-align:center;padding:30px;margin-top:60px}
+
+/* MOBILE */
+@media(max-width:700px){
+nav{flex-direction:column;gap:12px}
+.slider{height:260px}
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1>Elegance Acessórios</h1>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#brincos">Brincos</a></li>
+<li><a href="#pulseiras">Pulseiras</a></li>
+<li><a href="#colares">Colares</a></li>
+<li><a href="#aneis">Aneis</a></li>
+<li><a href="#contato">Contatos</a></li>
+</ul>
+</nav>
+
+<div class="slider">
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e">
+    <div class="caption">
+      <h2>Elegância em Cada Detalhe</h2>
+      <p>Anéis sofisticados para momentos especiais</p>
+      <a href="#aneis" class="btn-slide">Comprar agora</a>
+    </div>
+  </div>
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d">
+    <div class="caption">
+      <h2>Estilo que Encanta</h2>
+      <p>Pulseiras modernas para seu dia a dia</p>
+      <a href="#pulseiras" class="btn-slide">Comprar agora</a>
+    </div>
+  </div>
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1">
+    <div class="caption">
+      <h2>Presente Perfeito</h2>
+      <p>Colares delicados para surpreender</p>
+      <a href="#colares" class="btn-slide">Comprar agora</a>
+    </div>
+  </div>
+
+</div>
+</header>
+
+<section id="home">
+<h2>Sobre nossa loja</h2>
+<div class="homebox">
+Somos apaixonados por acessórios femininos elegantes e modernos. Nossa loja oferece brincos, pulseiras, colares e aneis 
+selecionados com qualidade e sofisticação, perfeitos para valorizar sua beleza em qualquer ocasião. 
+Trabalhamos com peças atuais, delicadas e cheias de estilo para transformar seu visual.
+</div>
+</section>
+
+<section id="brincos">
+<h2>Brincos</h2>
+<div class="grid">
+<div class="card"><img src="fotosite/1.jpeg"><h3>Brinco Dourado Luxo</h3>
+<div class="price">R$ 49,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite/2.jpeg"><h3>Brinco Delicado</h3>
+<div class="price">R$ 39,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite\3.jpeg"><h3>Brinco Moderno</h3>
+<div class="price">R$ 44,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+</div>
+</section>
+
+<section id="pulseiras">
+<h2>Pulseiras</h2>
+<div class="grid">
+<div class="card"><img src="fotosite/5.jpeg"><h3>Pulseira Dourada</h3>
+<div class="price">R$ 59,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite/7.jpeg"><h3>Pulseira Minimalista</h3>
+<div class="price">R$ 42,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite/6.jpeg"><h3>Pulseira Charmosa</h3>
+<div class="price">R$ 64,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+</div>
+</section>
+
+<section id="colares">
+<h2>Colares</h2>
+<div class="grid">
+<div class="card"><img src="fotosite/8.jpeg"><h3>Colar Delicado</h3>
+<div class="price">R$ 69,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite/11.jpeg"><h3>Colar Luxo</h3>
+<div class="price">R$ 89,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite/9.jpeg"><h3>Colar Tendência</h3>
+<div class="price">R$ 74,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+</div>
+</section>
+
+<section id="aneis">
+<h2>Aneis</h2>
+<div class="grid">
+<div class="card"><img src="fotosite\12.jpg"><h3>Anel Estiloso</h3>
+<div class="price">R$ 89,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite\13.jpg"><h3>Anel Brilhante</h3>
+<div class="price">R$ 99,90</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+
+<div class="card"><img src="fotosite\14.jpg"><h3>Anel Delicado</h3>
+<div class="price">R$ 76,80</div><a class="btn" href="https://wa.me/5500000000000">Comprar no WhatsApp</a></div>
+</div>
+</section>
+
+
+
+
+
+<section id="contato">
+<h2>Contato</h2>
+<div class="contact-wrap">
+<form>
+<input type="text" placeholder="Nome" required>
+<input type="email" placeholder="E-mail" required>
+<input type="tel" placeholder="Telefone" required>
+<textarea placeholder="Mensagem"></textarea>
+<button type="submit">Enviar Mensagem</button>
+</form>
+
+<div class="info">
+<strong>Telefone:</strong> (11) 90000-0000<br>
+<strong>Email:</strong> contato@elegance.com<br>
+<strong>Horário:</strong> Segunda a Sexta 8:00 as 17:00 - Comercial<br><br>
+<strong>Formas de pagamentos:</strong><br>Cartão de crédito<br>Boleto bancário<br>Pix<br><br>
+<a class="btn" href="https://wa.me/5500000000000">Falar no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Elegance Acessórios - Todos os direitos reservados
+</footer>
+
+
+</body>
+</html>
